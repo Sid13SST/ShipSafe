@@ -2,4 +2,4 @@
 # hash-pinned lock compiled from this file. Install into a venv separate from
 # the demo app: semgrep pins an opentelemetry-api older than fastapi allows.
 pip-audit==2.10.1
-semgrep==1.185.0
+semgrep==1.186.0
